@@ -26,10 +26,10 @@ s = Student()
 s.show()
 ```
 ## Output
-
+```
 Enter the student's name: Priya
 This is non-parameterized constructor
 Welcome, Priya
-
+```
 ## Result
 thus the excepted output is executed successfully.
